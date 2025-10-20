@@ -24,7 +24,7 @@ Ora dobbiamo selezionare i materiali per fare l’inventario vero e proprio.
 <img width="1043" height="532" alt="Lente per scelta materiale BSI" src="https://github.com/user-attachments/assets/49c23fd1-26f5-475c-b9f7-06acb97ae7b4" />
 
 9) Scegliamo il materiale da inventariare, consiglio di prendere nota dello stock attuale in questo momento
-10) Una volta selezionato il materiale scriviamo nella sezione “Qté” la quantità da rimuovere allo stock in positivo, e quella da aggiungere allo stock in negativo. Attenzione ai segni al contrario! 
+10) Una volta selezionato il materiale scriviamo nella sezione “Qté” la quantità da rimuovere allo stock in positivo, e quella da aggiungere allo stock in negativo. Attenzione ai segni al contrario e alle unità di misura! 
 11) Continuiamo con il punto 10 fino a quando non abbiamo terminato. 
 
 Conclusione e chiusura del BSI
