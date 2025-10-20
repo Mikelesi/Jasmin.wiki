@@ -31,7 +31,7 @@ Now we need to select the materials to perform the actual inventory.
 9. Choose the material to be inventoried — it is recommended to take note of the current stock level at this time.
 
 10. Once the material is selected, enter in the “Qté” (Quantity) field the amount to remove from stock as a positive value, and the amount to add to stock as a negative value.
-⚠️ Be careful not to invert the signs!
+⚠️ Be careful not to invert the signs and be careful of the mesurement units!
 
 11. Continue with step 10 until all materials have been processed.
 
