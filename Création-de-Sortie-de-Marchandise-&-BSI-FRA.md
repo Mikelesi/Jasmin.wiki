@@ -35,8 +35,8 @@ Maintenant que nous avons la liste des besoins, nous préparons un matériel à 
 5.  Prélever le premier matériel de la liste.
 <img width="684" height="22" alt="image" src="https://github.com/user-attachments/assets/df6f71ef-5345-4b4c-90ee-b5100bb2887d" />
 
-    * ✅ **Vérification :** S'assurer que le code matériel est correct.
-    * 👀 **Un doute ?** Si vous n'êtes pas sûr, vérifiez toujours la fiche originale avant de couper/prendre. Mieux vaut un contrôle supplémentaire qu'un article erroné.
+    > ✅ **Vérification :** S'assurer que le code matériel est correct.
+    > 👀 **Un doute ?** Si vous n'êtes pas sûr, vérifiez toujours la fiche originale avant de couper/prendre. Mieux vaut un contrôle supplémentaire qu'un article erroné.
 
 6.  **Calcul de la quantité cible :**
     Prenez le besoin indiqué sur l'impression et **soustrayez un pourcentage (indicativement 4%)**.
